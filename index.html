@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudySync</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- =========================
+         1. WELCOME PAGE
+    ========================== -->
+
+    <section class="screen active" id="welcome">
+
+        <div class="graduation">🎓</div>
+
+        <h1>
+            Study<span>Sync</span>
+        </h1>
+
+        <p class="tagline">
+            Find the perfect time<br>
+            to study together.
+        </p>
+
+        <div class="students">
+            👩🏻‍💻 👨🏻‍💻 👩🏻‍🎓
+        </div>
+
+        <button class="gradient-btn"
+                onclick="showScreen('login')">
+            Start Planning ✨
+        </button>
+
+        <button class="white-btn"
+                onclick="alert('StudySync helps students find a common study time.')">
+            How it works?　▷
+        </button>
+
+        <p class="bottom-text">
+            No login required · Just start planning
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         2. LOGIN
+    ========================== -->
+
+    <section class="screen" id="login">
+
+        <button class="back-btn"
+                onclick="showScreen('welcome')">
+            ←
+        </button>
+
+        <h2>
+            Study<span>Sync</span>
+        </h2>
+
+        <h3>Welcome back!</h3>
+
+        <p>
+            Login to continue your study journey.
+        </p>
+
+        <div class="tabs">
+            <button class="tab active-tab">
+                Login
+            </button>
+
+            <button class="tab"
+                    onclick="showScreen('signup')">
+                Sign Up
+            </button>
+        </div>
+
+        <input
+            type="text"
+            placeholder="✉  Email or Phone number"
+        >
+
+        <input
+            type="password"
+            placeholder="🔒  Password"
+        >
+
+        <a class="forgot">
+            Forgot Password?
+        </a>
+
+        <button class="gradient-btn"
+                onclick="showScreen('dashboard')">
+            Login →
+        </button>
+
+        <div class="or">
+            or
+        </div>
+
+        <button class="white-btn">
+            🌈 Continue with Google
+        </button>
+
+        <p>
+            Don't have an account?
+            <a onclick="showScreen('signup')">
+                Sign Up
+            </a>
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         3. SIGN UP
+    ========================== -->
+
+    <section class="screen" id="signup">
+
+        <button class="back-btn"
+                onclick="showScreen('login')">
+            ←
+        </button>
+
+        <h2>
+            Study<span>Sync</span>
+        </h2>
+
+        <h3>Create your account</h3>
+
+        <p>
+            Let's get you started!
+        </p>
+
+        <div class="tabs">
+
+            <button class="tab"
+                    onclick="showScreen('login')">
+                Login
+            </button>
+
+            <button class="tab active-tab">
+                Sign Up
+            </button>
+
+        </div>
+
+        <input
+            type="text"
+            placeholder="♙  Full Name"
+        >
+
+        <input
+            type="text"
+            placeholder="✉  Email or Phone number"
+        >
+
+        <input
+            type="password"
+            placeholder="🔒  Create Password"
+        >
+
+        <input
+            type="password"
+            placeholder="🔒  Confirm Password"
+        >
+
+        <label>
+            Verify your phone / email
+        </label>
+
+        <div class="otp">
+
+            <input maxlength="1">
+            <input maxlength="1">
+            <input maxlength="1">
+            <input maxlength="1">
+            <input maxlength="1">
+            <input maxlength="1">
+
+        </div>
+
+        <input
+            type="text"
+            placeholder="♙  Username"
+        >
+
+        <button class="gradient-btn"
+                onclick="showScreen('group')">
+            Create Account →
+        </button>
+
+    </section>
+
+
+    <!-- =========================
+         4. CREATE STUDY GROUP
+    ========================== -->
+
+    <section class="screen" id="group">
+
+        <button class="back-btn"
+                onclick="showScreen('signup')">
+            ←
+        </button>
+
+        <div class="circle pink">
+            👥
+        </div>
+
+        <h2>
+            Create Your<br>
+            Study Group
+        </h2>
+
+        <p>
+            Let's get started!
+        </p>
+
+        <label>
+            Group Name
+        </label>
+
+        <input
+            type="text"
+            value="DSA Study Squad"
+        >
+
+        <label>
+            Subject (Optional)
+        </label>
+
+        <input
+            type="text"
+            value="📕  Data Structures & Algorithms"
+        >
+
+        <label>
+            Session Duration
+        </label>
+
+        <div class="duration">
+
+            <button>
+                30 min
+            </button>
+
+            <button class="selected">
+                60 min
+            </button>
+
+            <button>
+                90 min
+            </button>
+
+            <button>
+                120 min
+            </button>
+
+        </div>
+
+        <button class="gradient-btn"
+                onclick="showScreen('members')">
+            Continue →
+        </button>
+
+    </section>
+
+
+    <!-- =========================
+         5. ADD MEMBERS
+    ========================== -->
+
+    <section class="screen" id="members">
+
+        <button class="back-btn"
+                onclick="showScreen('group')">
+            ←
+        </button>
+
+        <div class="circle purple">
+            👤+
+        </div>
+
+        <h2>
+            Add Your<br>
+            Team Members
+        </h2>
+
+        <p>
+            Add the people who will join
+        </p>
+
+        <div class="member">
+            🧑🏻
+            <b>
+                Latika (You) 👑
+            </b>
+            🗑
+        </div>
+
+        <div class="member">
+
+            🧑🏻
+
+            <div>
+                <b>Member 2</b>
+                <small>Enter name</small>
+            </div>
+
+            🗑
+
+        </div>
+
+        <div class="member">
+
+            🧑🏻
+
+            <div>
+                <b>Member 3</b>
+                <small>Enter name</small>
+            </div>
+
+            🗑
+
+        </div>
+
+        <div class="member">
+
+            🧑🏻
+
+            <div>
+                <b>Member 4</b>
+                <small>Enter name</small>
+            </div>
+
+            🗑
+
+        </div>
+
+        <button class="white-btn">
+            ＋ Add More Members
+        </button>
+
+        <button class="gradient-btn"
+                onclick="showScreen('availability')">
+            Continue →
+        </button>
+
+    </section>
+
+
+    <!-- =========================
+         6. AVAILABILITY
+    ========================== -->
+
+    <section class="screen" id="availability">
+
+        <button class="back-btn"
+                onclick="showScreen('members')">
+            ←
+        </button>
+
+        <div class="circle green">
+            🗓️
+        </div>
+
+        <h2>
+            Set Everyone's<br>
+            Availability
+        </h2>
+
+        <p>
+            Add free time for each day
+        </p>
+
+        <div class="days">
+
+            <button class="day active-day">
+                Mon
+            </button>
+
+            <button class="day">
+                Tue
+            </button>
+
+            <button class="day">
+                Wed
+            </button>
+
+            <button class="day">
+                Thu
+            </button>
+
+            <button class="day">
+                Fri
+            </button>
+
+            <button class="day">
+                Sat
+            </button>
+
+            <button class="day">
+                Sun
+            </button>
+
+        </div>
+
+        <label>Monday</label>
+
+        <div class="time-row">
+
+            <select>
+                <option>5:00 PM</option>
+            </select>
+
+            <span>to</span>
+
+            <select>
+                <option>8:00 PM</option>
+            </select>
+
+            <span>🗑</span>
+
+        </div>
+
+
+        <label>Tuesday</label>
+
+        <div class="time-row">
+
+            <select>
+                <option>4:00 PM</option>
+            </select>
+
+            <span>to</span>
+
+            <select>
+                <option>7:00 PM</option>
+            </select>
+
+            <span>🗑</span>
+
+        </div>
+
+
+        <label>Wednesday</label>
+
+        <div class="time-row">
+
+            <select>
+                <option>6:00 PM</option>
+            </select>
+
+            <span>to</span>
+
+            <select>
+                <option>9:00 PM</option>
+            </select>
+
+            <span>🗑</span>
+
+        </div>
+
+        <button class="white-btn">
+            ＋ Add Break / Another Slot
+        </button>
+
+        <button class="green-btn"
+                onclick="showScreen('slots')">
+            Save & Continue →
+        </button>
+
+    </section>
+
+
+    <!-- =========================
+         7. RANKED STUDY SLOTS
+    ========================== -->
+
+    <section class="screen" id="slots">
+
+        <h2>
+            Best Study Times
+        </h2>
+
+        <p>
+            Top time slots that work for everyone
+        </p>
+
+        <div class="slot">
+
+            <div class="rank">
+                🥇
+            </div>
+
+            <div>
+
+                <b>
+                    Monday
+                </b>
+
+                <strong>
+                    6:00 PM – 7:00 PM
+                </strong>
+
+                <small>
+                    👥 4/4 members available
+                </small>
+
+                <small>
+                    💗 Match Score: 96%
+                </small>
+
+            </div>
+
+            <div>
+                ›
+            </div>
+
+        </div>
+
+
+        <div class="slot">
+
+            <div class="rank">
+                🥈
+            </div>
+
+            <div>
+
+                <b>
+                    Wednesday
+                </b>
+
+                <strong>
+                    7:00 PM – 8:00 PM
+                </strong>
+
+                <small>
+                    👥 3/4 members available
+                </small>
+
+                <small>
+                    💗 Match Score: 82%
+                </small>
+
+            </div>
+
+            <div>
+                ›
+            </div>
+
+        </div>
+
+
+        <div class="slot">
+
+            <div class="rank">
+                🥉
+            </div>
+
+            <div>
+
+                <b>
+                    Tuesday
+                </b>
+
+                <strong>
+                    5:00 PM – 6:00 PM
+                </strong>
+
+                <small>
+                    👥 3/4 members available
+                </small>
+
+                <small>
+                    💗 Match Score: 75%
+                </small>
+
+            </div>
+
+            <div>
+                ›
+            </div>
+
+        </div>
+
+        <button class="white-btn">
+            See more options ↓
+        </button>
+
+        <button class="gradient-btn"
+                onclick="showScreen('preview')">
+            View Top Slot →
+        </button>
+
+    </section>
+
+
+    <!-- =========================
+         8. SLOT PREVIEW
+    ========================== -->
+
+    <section class="screen" id="preview">
+
+        <button class="back-btn"
+                onclick="showScreen('slots')">
+            ←
+        </button>
+
+        <h2>
+            Slot Preview
+        </h2>
+
+        <p>
+            Here's how this session looks
+        </p>
+
+        <div class="preview-card">
+
+            <b>
+                Monday
+            </b>
+
+            <strong>
+                6:00 PM – 7:00 PM
+            </strong>
+
+            <div class="avatars">
+                👩🏻 👨🏻 👩🏻 👨🏻
+            </div>
+
+            <b>
+                👥 4 / 4 Members Available
+            </b>
+
+            <div class="available">
+                Everyone is free! 🎉
+            </div>
+
+        </div>
+
+        <div class="details">
+
+            📅 Subject
+            <b>Data Structures & Algorithms</b>
+
+            <br>
+
+            ⏱ Duration
+            <b>60 Minutes</b>
+
+            <br>
+
+            👥 Group
+            <b>DSA Study Squad</b>
+
+        </div>
+
+        <button class="gradient-btn"
+                onclick="showScreen('confirmed')">
+            Looks Good! Schedule It
+        </button>
+
+    </section>
+
+
+    <!-- =========================
+         9. CONFIRMED
+    ========================== -->
+
+    <section class="screen" id="confirmed">
+
+        <div class="check">
+            ✓
+        </div>
+
+        <h2>
+            Session Confirmed!
+        </h2>
+
+        <p>
+            Your study session is scheduled
+        </p>
+
+        <div class="details">
+
+            📘 <b>DSA Study Squad</b>
+
+            <br>
+
+            Data Structures & Algorithms
+
+            <br><br>
+
+            📅 Monday, 6:00 PM – 7:00 PM
+
+            <br>
+
+            ⏱ 60 Minutes
+
+            <br>
+
+            👥 4 Members
+
+            <br><br>
+
+            🟢 Everyone is available! ✓
+
+        </div>
+
+        <button class="green-btn"
+                onclick="showScreen('dashboard')">
+            Back to Dashboard
+        </button>
+
+    </section>
+
+
+    <!-- =========================
+         10. DASHBOARD
+    ========================== -->
+
+    <section class="screen dashboard"
+             id="dashboard">
+
+        <h2>
+            Study<span>Sync</span>
+        </h2>
+
+        <h3>
+            Hi, Latika! 👋
+        </h3>
+
+        <p>
+            Ready for a productive study session?
+        </p>
+
+        <div class="next-session">
+
+            <small>
+                Next Session
+            </small>
+
+            <h3>
+                DSA Study Squad
+            </h3>
+
+            <b>
+                Monday, 6:00 PM – 7:00 PM
+            </b>
+
+            <div class="big-student">
+                👩🏻‍💻
+            </div>
+
+        </div>
+
+        <h3>
+            Your Groups
+        </h3>
+
+        <div class="group-card">
+
+            📘
+
+            <div>
+                <b>
+                    DSA Study Squad
+                </b>
+
+                <small>
+                    4 members · Next: Mon, 6:00 PM
+                </small>
+            </div>
+
+            ⋮
+
+        </div>
+
+        <div class="group-card">
+
+            ⚙️
+
+            <div>
+                <b>
+                    Web Dev Buddies
+                </b>
+
+                <small>
+                    3 members · Next: Wed, 7:00 PM
+                </small>
+            </div>
+
+            ⋮
+
+        </div>
+
+        <nav class="bottom-nav">
+
+            <button onclick="showScreen('dashboard')">
+                ⌂
+                <small>Home</small>
+            </button>
+
+            <button onclick="showScreen('members')">
+                ♧
+                <small>Groups</small>
+            </button>
+
+            <button onclick="showScreen('group')"
+                    class="plus">
+                +
+            </button>
+
+            <button onclick="showScreen('calendar')">
+                ▣
+                <small>Calendar</small>
+            </button>
+
+            <button>
+                ♙
+                <small>Profile</small>
+            </button>
+
+        </nav>
+
+    </section>
+
+
+    <!-- =========================
+         11. CALENDAR
+    ========================== -->
+
+    <section class="screen calendar"
+             id="calendar">
+
+        <button class="back-btn"
+                onclick="showScreen('dashboard')">
+            ←
+        </button>
+
+        <h2>
+            Calendar
+        </h2>
+
+        <h3>
+            ‹　 May 2025　 ›
+        </h3>
+
+        <div class="calendar-grid">
+
+            <b>Mon</b>
+            <b>Tue</b>
+            <b>Wed</b>
+            <b>Thu</b>
+            <b>Fri</b>
+            <b>Sat</b>
+            <b>Sun</b>
+
+            <span>19</span>
+            <span>20</span>
+            <span>21</span>
+            <span>22</span>
+            <span>23</span>
+            <span>24</span>
+            <span>25</span>
+
+        </div>
+
+        <div class="event green-event">
+            Web Dev Buddies
+            <small>
+                5:00 – 6:00 PM
+            </small>
+        </div>
+
+        <div class="event pink-event">
+            DSA Study Squad
+            <small>
+                6:00 – 7:00 PM
+            </small>
+        </div>
+
+        <div class="event purple-event">
+            AI/ML Group
+            <small>
+                8:00 – 9:00 PM
+            </small>
+        </div>
+
+        <nav class="bottom-nav">
+
+            <button onclick="showScreen('dashboard')">
+                ⌂
+                <small>Home</small>
+            </button>
+
+            <button>
+                ♧
+                <small>Groups</small>
+            </button>
+
+            <button onclick="showScreen('group')"
+                    class="plus">
+                +
+            </button>
+
+            <button onclick="showScreen('calendar')">
+                ▣
+                <small>Calendar</small>
+            </button>
+
+            <button>
+                ♙
+                <small>Profile</small>
+            </button>
+
+        </nav>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
